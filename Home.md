@@ -1,6 +1,6 @@
 # Trabalho Prático de Comunicação de Dados
 
-## Autores: André Teixeira(21126), Nárcio Silvestre(21723)
+## Autores: André Teixeira(21126), Nárcio Silvestre(21723), André Freitas(21112)
 
 ## Índice
    * Introdução
